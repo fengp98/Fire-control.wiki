@@ -23,4 +23,7 @@ Welcome to the Fire-control wiki!
 #### [011建筑防火 建筑防爆](https://github.com/fengp98/Fire-control/wiki/%E6%B6%88%E9%98%B2%E5%AE%89%E5%85%A8%E6%8A%80%E6%9C%AF%E5%AE%9E%E5%8A%A1-011-%E5%BB%BA%E7%AD%91%E9%98%B2%E7%81%AB-%E5%BB%BA%E7%AD%91%E9%98%B2%E7%88%86)
 
 #### [012建筑防火 建筑设备防火防爆](https://github.com/fengp98/Fire-control/wiki/%E6%B6%88%E9%98%B2%E5%AE%89%E5%85%A8%E6%8A%80%E6%9C%AF%E5%AE%9E%E5%8A%A1-012-%E5%BB%BA%E7%AD%91%E9%98%B2%E7%81%AB-%E5%BB%BA%E7%AD%91%E8%AE%BE%E5%A4%87%E9%98%B2%E7%81%AB%E9%98%B2%E7%88%86)
+
 #### [013建筑防火 建筑装修、保温材料防火](https://github.com/fengp98/Fire-control/wiki/%E6%B6%88%E9%98%B2%E5%AE%89%E5%85%A8%E6%8A%80%E6%9C%AF%E5%AE%9E%E5%8A%A1-013-%E5%BB%BA%E7%AD%91%E9%98%B2%E7%81%AB-%E5%BB%BA%E7%AD%91%E8%A3%85%E4%BF%AE%E3%80%81%E4%BF%9D%E6%B8%A9%E6%9D%90%E6%96%99%E9%98%B2%E7%81%AB)
+
+[014建筑防火 灭火救援设施](https://github.com/fengp98/Fire-control/wiki/%E6%B6%88%E9%98%B2%E5%AE%89%E5%85%A8%E6%8A%80%E6%9C%AF%E5%AE%9E%E5%8A%A1-014-%E5%BB%BA%E7%AD%91%E9%98%B2%E7%81%AB-%E7%81%AD%E7%81%AB%E6%95%91%E6%8F%B4%E8%AE%BE%E6%96%BD)
