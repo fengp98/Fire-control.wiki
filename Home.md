@@ -26,4 +26,8 @@ Welcome to the Fire-control wiki!
 
 #### [第二篇 建筑防火 第十章 建筑装修、保温材料防火](https://github.com/fengp98/Fire-control/wiki/%E6%B6%88%E9%98%B2%E5%AE%89%E5%85%A8%E6%8A%80%E6%9C%AF%E5%AE%9E%E5%8A%A1-02-%E5%BB%BA%E7%AD%91%E9%98%B2%E7%81%AB-10%E5%BB%BA%E7%AD%91%E8%A3%85%E4%BF%AE%E3%80%81%E4%BF%9D%E6%B8%A9%E6%9D%90%E6%96%99%E9%98%B2%E7%81%AB)
 
-[第二篇 建筑防火 第十一章 灭火救援设施](https://github.com/fengp98/Fire-control/wiki/%E6%B6%88%E9%98%B2%E5%AE%89%E5%85%A8%E6%8A%80%E6%9C%AF%E5%AE%9E%E5%8A%A1-02-%E5%BB%BA%E7%AD%91%E9%98%B2%E7%81%AB-11%E7%81%AD%E7%81%AB%E6%95%91%E6%8F%B4%E8%AE%BE%E6%96%BD)
+#### [第二篇 建筑防火 第十一章 灭火救援设施](https://github.com/fengp98/Fire-control/wiki/%E6%B6%88%E9%98%B2%E5%AE%89%E5%85%A8%E6%8A%80%E6%9C%AF%E5%AE%9E%E5%8A%A1-02-%E5%BB%BA%E7%AD%91%E9%98%B2%E7%81%AB-11%E7%81%AD%E7%81%AB%E6%95%91%E6%8F%B4%E8%AE%BE%E6%96%BD)
+
+#### [第三篇 建筑消防设施 第二章 室内外消防给水系统](https://github.com/fengp98/Fire-control/wiki/%E6%B6%88%E9%98%B2%E5%AE%89%E5%85%A8%E6%8A%80%E6%9C%AF%E5%AE%9E%E5%8A%A1-03-%E5%BB%BA%E7%AD%91%E6%B6%88%E9%98%B2%E8%AE%BE%E6%96%BD-02%E5%AE%A4%E5%86%85%E5%A4%96%E6%B6%88%E9%98%B2%E7%BB%99%E6%B0%B4%E7%B3%BB%E7%BB%9F)
+
+#### [第三篇 建筑消防设施 第三章 自动喷水灭火系统](https://github.com/fengp98/Fire-control/wiki/%E6%B6%88%E9%98%B2%E5%AE%89%E5%85%A8%E6%8A%80%E6%9C%AF%E5%AE%9E%E5%8A%A1-03-%E5%BB%BA%E7%AD%91%E6%B6%88%E9%98%B2%E8%AE%BE%E6%96%BD-03%E8%87%AA%E5%8A%A8%E5%96%B7%E6%B0%B4%E7%81%AD%E7%81%AB%E7%B3%BB%E7%BB%9F)
