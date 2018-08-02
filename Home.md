@@ -41,3 +41,5 @@ Welcome to the Fire-control wiki!
 #### [第三篇 建筑消防设施 第七章 泡沫灭火系统](https://github.com/fengp98/Fire-control/wiki/%E6%B6%88%E9%98%B2%E5%AE%89%E5%85%A8%E6%8A%80%E6%9C%AF%E5%AE%9E%E5%8A%A1-03-%E5%BB%BA%E7%AD%91%E6%B6%88%E9%98%B2%E8%AE%BE%E6%96%BD-07%E6%B3%A1%E6%B2%AB%E7%81%AD%E7%81%AB%E7%B3%BB%E7%BB%9F)
 
 #### [第三篇 建筑消防设施 第八章 干粉灭火系统](https://github.com/fengp98/Fire-control/wiki/%E6%B6%88%E9%98%B2%E5%AE%89%E5%85%A8%E6%8A%80%E6%9C%AF%E5%AE%9E%E5%8A%A1-03-%E5%BB%BA%E7%AD%91%E6%B6%88%E9%98%B2%E8%AE%BE%E6%96%BD-08%E5%B9%B2%E7%B2%89%E7%81%AD%E7%81%AB%E7%B3%BB%E7%BB%9F)
+
+#### [第三篇 建筑消防设施 第九章 火灾自动报警系统](https://github.com/fengp98/Fire-control/wiki/%E6%B6%88%E9%98%B2%E5%AE%89%E5%85%A8%E6%8A%80%E6%9C%AF%E5%AE%9E%E5%8A%A1-03-%E5%BB%BA%E7%AD%91%E6%B6%88%E9%98%B2%E8%AE%BE%E6%96%BD-09%E7%81%AB%E7%81%BE%E8%87%AA%E5%8A%A8%E6%8A%A5%E8%AD%A6%E7%B3%BB%E7%BB%9F)
