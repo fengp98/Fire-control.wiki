@@ -1,2 +1,3 @@
 
 <a href="http://www.codecogs.com/eqnedit.php?latex=A_{v}C_{v}=\frac{M_{p}}{\rho&space;_{0}}\left&space;[&space;\frac{T^{2}&plus;\left&space;(&space;\frac{A_{v}C_{v}}{A_{0}C_{0}}&space;\right&space;)^2TT_{0}}{2gd_{b}\Delta&space;TT_{0}}&space;\right&space;]^{1/2}" target="_blank"><img src="http://latex.codecogs.com/gif.latex?A_{v}C_{v}=\frac{M_{p}}{\rho&space;_{0}}\left&space;[&space;\frac{T^{2}&plus;\left&space;(&space;\frac{A_{v}C_{v}}{A_{0}C_{0}}&space;\right&space;)^2TT_{0}}{2gd_{b}\Delta&space;TT_{0}}&space;\right&space;]^{1/2}" title="A_{v}C_{v}=\frac{M_{p}}{\rho _{0}}\left [ \frac{T^{2}+\left ( \frac{A_{v}C_{v}}{A_{0}C_{0}} \right )^2TT_{0}}{2gd_{b}\Delta TT_{0}} \right ]^{1/2}" /></a>
+
