@@ -5,4 +5,4 @@
 
 ![城市消防远程监控系统组成](https://github.com/fengp98/Mytest/blob/master/%E5%9F%8E%E5%B8%82%E6%B6%88%E9%98%B2%E8%BF%9C%E7%A8%8B%E7%9B%91%E6%8E%A7%E7%B3%BB%E7%BB%9F%E7%BB%84%E6%88%90.jpg)
 
-![表3-12-1]()
+![表3-12-1](https://github.com/fengp98/Mytest/blob/master/%E8%A1%A83-12-1.jpg)
