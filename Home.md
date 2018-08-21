@@ -49,3 +49,7 @@ Welcome to the Fire-control wiki!
 #### [第三篇 建筑消防设施 第十一章 消防应急照明和疏散指示系统](https://github.com/fengp98/Fire-control/wiki/%E6%B6%88%E9%98%B2%E5%AE%89%E5%85%A8%E6%8A%80%E6%9C%AF%E5%AE%9E%E5%8A%A1-03-%E5%BB%BA%E7%AD%91%E6%B6%88%E9%98%B2%E8%AE%BE%E6%96%BD-11%E6%B6%88%E9%98%B2%E5%BA%94%E6%80%A5%E7%85%A7%E6%98%8E%E5%92%8C%E7%96%8F%E6%95%A3%E6%8C%87%E7%A4%BA%E7%B3%BB%E7%BB%9F)
 
 #### [第三篇 建筑消防设施 第十二章 城市消防远程监控系统](https://github.com/fengp98/Fire-control/wiki/%E6%B6%88%E9%98%B2%E5%AE%89%E5%85%A8%E6%8A%80%E6%9C%AF%E5%AE%9E%E5%8A%A1-03-%E5%BB%BA%E7%AD%91%E6%B6%88%E9%98%B2%E8%AE%BE%E6%96%BD-12%E5%9F%8E%E5%B8%82%E6%B6%88%E9%98%B2%E8%BF%9C%E7%A8%8B%E7%9B%91%E6%8E%A7%E7%B3%BB%E7%BB%9F)
+
+#### [第三篇 建筑消防设施 第十三章 建筑灭火器配置](https://github.com/fengp98/Fire-control/wiki/%E6%B6%88%E9%98%B2%E5%AE%89%E5%85%A8%E6%8A%80%E6%9C%AF%E5%AE%9E%E5%8A%A1-03-%E5%BB%BA%E7%AD%91%E6%B6%88%E9%98%B2%E8%AE%BE%E6%96%BD-13%E5%BB%BA%E7%AD%91%E7%81%AD%E7%81%AB%E5%99%A8%E9%85%8D%E7%BD%AE)
+
+#### [第三篇 建筑消防设施 第十四章 消防供配电](https://github.com/fengp98/Fire-control/wiki/%E6%B6%88%E9%98%B2%E5%AE%89%E5%85%A8%E6%8A%80%E6%9C%AF%E5%AE%9E%E5%8A%A1-03-%E5%BB%BA%E7%AD%91%E6%B6%88%E9%98%B2%E8%AE%BE%E6%96%BD-14%E6%B6%88%E9%98%B2%E4%BE%9B%E9%85%8D%E7%94%B5)
