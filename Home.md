@@ -53,3 +53,7 @@ Welcome to the Fire-control wiki!
 #### [第三篇 建筑消防设施 第十三章 建筑灭火器配置](https://github.com/fengp98/Fire-control/wiki/%E6%B6%88%E9%98%B2%E5%AE%89%E5%85%A8%E6%8A%80%E6%9C%AF%E5%AE%9E%E5%8A%A1-03-%E5%BB%BA%E7%AD%91%E6%B6%88%E9%98%B2%E8%AE%BE%E6%96%BD-13%E5%BB%BA%E7%AD%91%E7%81%AD%E7%81%AB%E5%99%A8%E9%85%8D%E7%BD%AE)
 
 #### [第三篇 建筑消防设施 第十四章 消防供配电](https://github.com/fengp98/Fire-control/wiki/%E6%B6%88%E9%98%B2%E5%AE%89%E5%85%A8%E6%8A%80%E6%9C%AF%E5%AE%9E%E5%8A%A1-03-%E5%BB%BA%E7%AD%91%E6%B6%88%E9%98%B2%E8%AE%BE%E6%96%BD-14%E6%B6%88%E9%98%B2%E4%BE%9B%E9%85%8D%E7%94%B5)
+
+#### [第四篇 其他建筑、场所防火 第一章 概述](https://github.com/fengp98/Fire-control/wiki/%E6%B6%88%E9%98%B2%E5%AE%89%E5%85%A8%E6%8A%80%E6%9C%AF%E5%AE%9E%E5%8A%A1-04-%E5%85%B6%E4%BB%96%E5%BB%BA%E7%AD%91%E3%80%81%E5%9C%BA%E6%89%80%E9%98%B2%E7%81%AB-01%E6%A6%82%E8%BF%B0)
+
+#### [第四篇 其他建筑、场所防火 第二章 石油化工企业防火](https://github.com/fengp98/Fire-control/wiki/%E6%B6%88%E9%98%B2%E5%AE%89%E5%85%A8%E6%8A%80%E6%9C%AF%E5%AE%9E%E5%8A%A1-04-%E5%85%B6%E4%BB%96%E5%BB%BA%E7%AD%91%E3%80%81%E5%9C%BA%E6%89%80%E9%98%B2%E7%81%AB-02%E7%9F%B3%E6%B2%B9%E5%8C%96%E5%B7%A5%E4%BC%81%E4%B8%9A%E9%98%B2%E7%81%AB)
